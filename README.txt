@@ -1,0 +1,5 @@
+TRAINING LOG — VERSION 1
+
+Open index.html on a desktop browser to try the interface. For installation and offline support, upload all app files to an HTTPS static host (for example GitHub Pages). Keep the files together at the root of the published site. On iPhone open the published URL in Safari, use Share > Add to Home Screen, and open the app once while online. Test offline before relying on it. Export JSON backups regularly from Settings. Local desktop and installed phone data are separate and do not sync automatically.
+
+Choose a template, mesocycle and phase, then Start workout. Check each completed set; enter actual final-set reps. Secondary weights are manual and prefilled from previous sessions when available. Accessory weights are entered as total load for volume purposes. DB incline primary weights are per dumbbell by default. Rounding defaults to nearest 5 lb, editable in Settings. Max changes and cycle/phase selection are manual. Estimated 1RM uses Epley (single reps use actual weight). Deload is optional. Do not take AMRAP sets to unsafe failure.
