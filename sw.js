@@ -1,4 +1,4 @@
-const CACHE = 'training-log-v33-cloud-configured';
+const CACHE = 'training-log-v34-login-fix';
 const FILES = ['./index.html','./cloud-config.js'];
 const OPTIONAL = ['./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', event => event.waitUntil((async()=>{
