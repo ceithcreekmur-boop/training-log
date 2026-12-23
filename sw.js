@@ -1,8 +1,10 @@
-const CACHE = 'training-log-v32-summits';
-const FILES = ['./index.html','./manifest.json','./icon-192.png','./icon-512.png'];
+const CACHE = 'training-log-v33-cloud-configured';
+const FILES = ['./index.html','./cloud-config.js'];
+const OPTIONAL = ['./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', event => event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
  await cache.addAll(FILES.map(url=>new Request(url,{cache:'reload'})));
+ await Promise.allSettled(OPTIONAL.map(url=>cache.add(new Request(url,{cache:'reload'}))));
  await self.skipWaiting();
 })()));
 self.addEventListener('activate', event => event.waitUntil((async()=>{
